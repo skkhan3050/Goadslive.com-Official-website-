@@ -63,7 +63,7 @@ export default defineConfig({
     open: true,
     watch: {
       usePolling: true,
-      ignored: ['**/dist/**', '**/perfomence.goadslive.in/**', '**/.git/**']
+      ignored: ['**/dist/**', '**/.git/**']
     }
   }
 });
