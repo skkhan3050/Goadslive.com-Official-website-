@@ -113,7 +113,7 @@ export const Hero: React.FC = () => {
               {/* Horizontal Shake Badge */}
               <div className="horizontal-shake">
                 <span className="w-2 h-2 rounded-full bg-[#ffc110] animate-pulse shadow-[0_0_8px_#ffc110]"></span>
-                ROI-Focused Performance Marketing
+                ROI-Focused Digital Marketing Agency &amp; Performance Marketing
               </div>
 
               <div>
@@ -128,6 +128,7 @@ export const Hero: React.FC = () => {
                 <div className="style_tag__N0rXy">
                   <span>Google Ads Management</span>
                   <span>Meta Ads (Facebook &amp; Instagram)</span>
+                  <span>Full Service Digital Marketing Agency</span>
                 </div>
 
                 {/* 3 Stats Items (100% Identical to Screenshot) */}
@@ -549,10 +550,10 @@ export const Hero: React.FC = () => {
               <div className="elementor-element elementor-element-0e40239 elementor-widget elementor-widget-text-editor text-slate-600 text-[15px] sm:text-[15.5px] leading-[1.7] space-y-3.5">
                 <div className="elementor-widget-container">
                   <p className="m-0 text-slate-600">
-                    Started in 2019, we have grown into one of India’s fastest scaling digital marketing agency. This success is backed by our clear, performance first mindset. Over the past 8 years, we’ve scaled over 500+ brands be it organically or inorganically. Our work is driven by performance marketing that delivers businesses with real outcomes. For us, success is measured by ROAS, revenue, impact, and sustainable growth.
+                    Started in 2019, Go Ads Live has grown into a leading digital marketing agency and trusted performance marketing agency in India. Backed by our clear, ROI-driven mindset, we have scaled over 500+ brands with full service digital marketing services, including high-intent <a href="/services/google-ads" className="text-amber-600 font-semibold hover:underline">Google Ads</a>, profitable <a href="/services/meta-ads" className="text-amber-600 font-semibold hover:underline">Meta advertising</a>, conversion-first <a href="/services/website-development" className="text-amber-600 font-semibold hover:underline">website development</a>, and organic <a href="/services/seo-services" className="text-amber-600 font-semibold hover:underline">SEO services</a>. For us, success is measured by ROAS, revenue, impact, and sustainable growth.
                   </p>
                   <p className="m-0 text-slate-700 font-medium pt-1">
-                    We have one simple objective, make Indian and global brands scale while turning their investments into profitable results.
+                    As a premier digital advertising agency and online marketing services partner, our objective is simple: help Indian and global businesses scale while turning their investments into predictable, profitable results.
                   </p>
                 </div>
               </div>

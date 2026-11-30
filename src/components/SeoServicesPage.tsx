@@ -471,17 +471,15 @@ export const SeoServicesPage: React.FC = () => {
 
               {/* Main Headline */}
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.14] tracking-tight mb-6 text-white">
-                Dominate Google Rankings with <br className="hidden sm:block" />
+                SEO Agency for Brands That Demand <br className="hidden sm:block" />
                 <span className="bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-300 bg-clip-text text-transparent">
-                  Data-Driven SEO Services
+                  Top Google Search Rankings
                 </span>
               </h1>
 
               {/* Subtitle */}
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-8 font-normal">
-                We diagnose the root causes and resolve them with <strong className="text-white font-semibold">Technical SEO</strong>,{' '}
-                <strong className="text-white font-semibold">On-Page Architecture</strong>, <strong className="text-white font-semibold">Local Map Pack</strong>, and{' '}
-                <strong className="text-white font-semibold">High-Authority Digital PR</strong> to turn organic searches into high-intent qualified leads.
+                As a full-service SEO agency, Go Ads Live delivers comprehensive search engine optimization services. We engineer <strong className="text-white font-semibold">Technical SEO services</strong>, <strong className="text-white font-semibold">On-Page SEO</strong>, <strong className="text-white font-semibold">Off-Page SEO</strong>, <strong className="text-white font-semibold">Local SEO services</strong>, and <strong className="text-white font-semibold">Ecommerce SEO services</strong>. Our organic systems connect seamlessly with our <a href="/services/website-development" className="text-amber-400 font-semibold hover:underline">website development agency</a> and <a href="/services/google-ads" className="text-amber-400 font-semibold hover:underline">Google Ads management</a> to drive qualified organic conversions.
               </p>
 
               {/* Live URL Audit Bar */}

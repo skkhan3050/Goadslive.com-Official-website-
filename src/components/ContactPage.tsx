@@ -133,14 +133,14 @@ ${modalData.message}`;
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#0F172A] leading-tight">
-                Connect With Our <br className="hidden sm:inline" />
+                Digital Marketing Agency Contact &amp; <br className="hidden sm:inline" />
                 <span className="text-[#f5a623]">
-                  Performance Growth Team
+                  Performance Growth Consultation
                 </span>
               </h1>
 
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto">
-                Looking for more leads, higher sales, better ROAS, or stronger brand visibility? Connect with GoAdsLive for Meta Ads, Google Ads, Influencer Marketing, SEO, and AI-powered performance scaling.
+                Ready to hire a digital marketing agency that delivers measurable business outcomes? Connect with GoAdsLive to schedule your digital marketing consultation. We engineer tailored digital marketing services for businesses looking to scale through <a href="/services/meta-ads" className="text-amber-600 font-semibold hover:underline">Meta Ads</a>, <a href="/services/google-ads" className="text-amber-600 font-semibold hover:underline">Google Ads</a>, and <a href="/services/seo-services" className="text-amber-600 font-semibold hover:underline">SEO services</a>.
               </p>
 
               {/* Quick Trust Highlights */}
@@ -177,10 +177,10 @@ ${modalData.message}`;
                       Let's Grow Together
                     </span>
                     <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
-                      Tell Us About Your Business Goals
+                      Schedule a Performance Marketing Consultation
                     </h2>
                     <p className="text-sm text-slate-600 mt-2 leading-relaxed">
-                      Looking for more leads, higher sales, better ROAS, or stronger brand visibility? Our experts are ready to audit your current campaigns and build an actionable growth roadmap.
+                      Looking to hire a digital marketing agency with proven ROI? Tell us about your business goals and get a customized audit across your paid media, tracking funnels, and conversion assets.
                     </p>
                   </div>
 

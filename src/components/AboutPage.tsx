@@ -405,11 +405,11 @@ export const AboutPage: React.FC = () => {
                 </div>
 
                 <h1 className="text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-[1.12] text-white">
-                  Built for Ecommerce Brands That Demand <span className="text-[#f5a623]">Real Revenue</span>, Not Vanity Metrics
+                  Performance Marketing Agency <span className="text-[#f5a623]">Built for Real Revenue</span>, Not Vanity Metrics
                 </h1>
 
                 <p className="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl font-normal">
-                  Go Ads Live is an elite, senior-operated growth agency. We partner with ambitious D2C founders across India, Australia, New Zealand, and Dubai to engineer predictable scaling systems across Meta Ads, Google Ads, UGC video creatives, and conversion-focused web engineering.
+                  Go Ads Live is an elite performance marketing agency and digital growth agency operated by senior digital marketing experts. We partner with ambitious D2C founders across India, Australia, New Zealand, and Dubai to engineer predictable scaling systems across <a href="/services/meta-ads" className="text-amber-400 font-semibold hover:underline">Meta Ads</a>, <a href="/services/google-ads" className="text-amber-400 font-semibold hover:underline">Google Ads</a>, <a href="/services" className="text-amber-400 font-semibold hover:underline">UGC video creatives</a>, and conversion-focused <a href="/services/website-development" className="text-amber-400 font-semibold hover:underline">website development</a>.
                 </p>
 
                 {/* Proof Pills */}
@@ -558,12 +558,12 @@ export const AboutPage: React.FC = () => {
 
                 {/* Main Heading */}
                 <h2 className="text-2xl sm:text-4xl lg:text-[42px] font-extrabold text-[#110A2E] tracking-tight leading-[1.2]">
-                  A Performance Marketing &amp; AI Powered Creative Agency Focused On Real Business Growth
+                  A Performance Marketing &amp; Digital Growth Agency Focused On Real Business Growth
                 </h2>
 
                 {/* Lead Text */}
                 <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
-                  GoAdsLive is a modern performance marketing agency helping startups, ecommerce brands, clinics, restaurants, and businesses scale faster through Meta Ads, Google Ads, AI creatives, influencer marketing, and conversion-focused digital strategies.
+                  GoAdsLive is an ROI-focused performance marketing agency and marketing strategy agency helping startups, ecommerce brands, clinics, and businesses scale faster. Our digital marketing experts deliver full-funnel digital marketing solutions through performance marketing services, <a href="/services/meta-ads" className="text-amber-600 font-semibold hover:underline">Meta Ads</a>, <a href="/services/google-ads" className="text-amber-600 font-semibold hover:underline">Google Ads</a>, <a href="/services/seo-services" className="text-amber-600 font-semibold hover:underline">organic SEO services</a>, and high-impact creative engineering.
                 </p>
 
                 {/* 2 Feature Blocks Side-by-Side */}

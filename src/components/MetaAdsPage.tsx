@@ -228,7 +228,7 @@ export const MetaAdsPage: React.FC = () => {
                 </h1>
 
                 <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-normal">
-                  Go Ads Live is a founder-led Meta ads agency for D2C and ecommerce brands. We plan, create, and manage Facebook ads and Instagram ads that turn passive scrolling into predictable, profitable purchases for brands in India, Australia, and New Zealand.
+                  Go Ads Live is an elite Meta Ads agency and Facebook ads agency for ecommerce and lead generation brands. We deliver full-funnel Facebook advertising services and Instagram advertising services — from creative testing and Meta Pixel tracking with Conversions API to profitable ecommerce Meta ads management, cross-channel synergy with our <a href="/services/google-ads" className="text-amber-400 font-semibold hover:underline">Google Ads agency</a>, and high-converting <a href="/services" className="text-amber-400 font-semibold hover:underline">UGC video creation services</a>.
                 </p>
 
                 {/* Markets We Serve Badges */}
@@ -372,13 +372,13 @@ export const MetaAdsPage: React.FC = () => {
                 <span>Sound Familiar?</span>
               </div>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#110A2E] tracking-tight leading-[1.15]">
-                Facebook and Instagram ads not{' '}
+                Facebook &amp; Instagram Advertising Services{' '}
                 <span className="bg-gradient-to-r from-rose-600 via-[#d97706] to-[#f5a623] bg-clip-text text-transparent">
-                  paying off?
+                  Bottlenecks We Solve
                 </span>
               </h2>
               <p className="mt-3.5 text-base text-slate-600 leading-relaxed font-normal">
-                Most ecommerce brands hit the exact same ceiling on Meta. Here are the 6 structural bottlenecks keeping your account stuck:
+                Most ecommerce and lead generation brands hit a growth ceiling on Meta. Our Meta ads management, Facebook lead generation frameworks, and Conversions API tracking eliminate these 6 common structural bottlenecks:
               </p>
             </div>
 

@@ -247,7 +247,7 @@ export const SocialMediaMarketingPage: React.FC = () => {
 
                 {/* Subtitle / Lede */}
                 <p className="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl font-normal">
-                  We plan, create, and scale Instagram, Facebook, and YouTube Shorts ecosystems for D2C e-commerce brands in India, Australia, and New Zealand. Scroll-stopping reels, high-save carousels, and proactive community management that build brand equity and turn followers into lifelong buyers.
+                  Go Ads Live is a premier social media marketing agency providing complete social media management services, Instagram marketing agency strategies, and social media advertising. We deliver high-impact social media content creation, brand storytelling, and viral reels designed to amplify our <a href="/services/meta-ads" className="text-amber-400 font-semibold hover:underline">Meta Ads agency</a> funnels and direct-response <a href="/services" className="text-amber-400 font-semibold hover:underline">UGC video production</a>.
                 </p>
 
                 {/* Target Markets */}

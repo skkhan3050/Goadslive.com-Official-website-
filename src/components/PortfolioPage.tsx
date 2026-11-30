@@ -484,16 +484,14 @@ export const PortfolioPage: React.FC = () => {
             </div>
 
             <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight">
-              Real Revenue.{' '}
+              Digital Marketing Portfolio &amp;{' '}
               <span className="bg-gradient-to-r from-amber-400 via-[#FAB20A] to-amber-300 bg-clip-text text-transparent">
-                Proven ROAS.
-              </span>{' '}
-              Predictable Growth.
+                Proven Case Studies
+              </span>
             </h1>
 
             <p className="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-10 leading-relaxed font-normal">
-              Explore how Go Ads Live scales high-growth D2C brands, generates high-intent qualified leads,
-              and builds lightning-fast Shopify stores with data-driven media buying and scientific creative testing.
+              Explore Go Ads Live's digital marketing portfolio and marketing campaign examples. Discover verified <a href="/services/meta-ads" className="text-amber-400 font-semibold hover:underline">Meta ads campaign results</a>, high-intent <a href="/services/google-ads" className="text-amber-400 font-semibold hover:underline">Google Ads campaign projects</a>, organic <a href="/services/seo-services" className="text-amber-400 font-semibold hover:underline">SEO project portfolio</a> wins, and conversion-first <a href="/services/website-development" className="text-amber-400 font-semibold hover:underline">website development portfolio</a> builds.
             </p>
 
             {/* Quick CTA buttons */}

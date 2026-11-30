@@ -400,16 +400,16 @@ export const WebsiteDevelopmentPage: React.FC = () => {
 
             {/* Primary Headline */}
             <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-[68px] font-black uppercase tracking-tight text-white leading-[1.12] max-w-5xl drop-shadow-md">
-              WE BUILD SCALABLE{' '}
+              WEBSITE DEVELOPMENT AGENCY FOR{' '}
               <span className="bg-gradient-to-r from-purple-400 via-amber-300 to-[#f5a623] text-transparent bg-clip-text">
-                DIGITAL EXPERIENCES
+                HIGH CONVERSION
               </span>{' '}
-              THAT GROW YOUR BUSINESS.
+              GROWTH.
             </h1>
 
             {/* Supporting Text */}
             <p className="mt-6 text-base sm:text-lg md:text-xl text-slate-200 max-w-3xl leading-relaxed font-normal drop-shadow">
-              From high-performing business websites to custom e-commerce platforms, we create responsive, user-friendly and conversion-focused digital experiences.
+              As a premier website development agency, Go Ads Live engineers high-performing business website development, ecommerce website development, WordPress development, and landing page development. Every site features responsive website design, SEO friendly architecture built for our <a href="/services/seo-services" className="text-[#FAB20A] font-semibold hover:underline">SEO services</a> and <a href="/services/google-ads" className="text-[#FAB20A] font-semibold hover:underline">Google Ads campaigns</a>, and sub-second speed optimization.
             </p>
 
             {/* Dual Action CTAs */}

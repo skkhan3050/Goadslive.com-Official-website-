@@ -219,7 +219,7 @@ export const GoogleAdsPage: React.FC = () => {
                 </h1>
 
                 <p className="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl font-normal">
-                  We engineer high-ROI Google Search, Shopping, and Performance Max campaigns for D2C &amp; Shopify brands across India, Australia, and New Zealand. Get your products in front of ready-to-buy customers at the precise second they search for what you sell.
+                  Go Ads Live is an elite Google Ads agency and PPC management agency. We engineer high-ROI Google Search ads, Google Shopping ads, Performance Max campaigns, and YouTube advertising with verified Google Ads conversion tracking. Scale cross-channel alongside our <a href="/services/meta-ads" className="text-amber-400 font-semibold hover:underline">Meta Ads agency</a> and conversion-focused <a href="/services/website-development" className="text-amber-400 font-semibold hover:underline">website development agency</a> services.
                 </p>
 
                 {/* Market Chips */}
@@ -386,10 +386,10 @@ export const GoogleAdsPage: React.FC = () => {
                 Challenges We Eliminate
               </span>
               <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
-                Is Your Google Ads Spend Leaking Without Profitable Sales?
+                Google Ads Management Services That Eliminate Budget Waste
               </h2>
               <p className="text-sm sm:text-base text-slate-600">
-                Most ecommerce brands struggle not because Google Ads does not work, but because of poor match-type architecture, unoptimized product feeds, and blind algorithm bidding.
+                Most ecommerce and lead generation brands struggle with Google advertising services not because search intent is lacking, but due to poorly structured Google Search ads, unsegmented Google Shopping ads, and unguided Performance Max campaigns.
               </p>
             </div>
 

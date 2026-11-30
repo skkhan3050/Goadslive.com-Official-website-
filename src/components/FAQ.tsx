@@ -45,23 +45,23 @@ export const FAQ: React.FC = () => {
             </div>
 
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#110A2E] tracking-tight leading-tight">
-              Performance marketing agency FAQs
+              Digital Marketing Agency &amp; Performance FAQs
             </h2>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
-              Clear answers regarding our founder-led model, ad spend thresholds, cross-border operations, and how we measure bottom-line success.
+              Clear answers regarding our founder-led digital marketing company model, full service digital marketing services, ad spend thresholds, cross-border operations, and how we measure bottom-line success.
             </p>
 
             <div className="p-6 rounded-2xl bg-[#FAF9FF] border border-purple-100 space-y-3">
               <div className="text-sm font-bold text-slate-900">Have a specific question about your brand?</div>
               <p className="text-xs text-slate-500 leading-relaxed">
-                Connect directly with our founder to discuss your ad accounts, margins, or international scaling roadmap.
+                Connect directly with our digital marketing experts to discuss your ad accounts, margins, or international scaling roadmap.
               </p>
               <a
-                href="#contact"
+                href="/contact"
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-purple-700 hover:text-purple-900 transition-colors pt-1"
               >
-                <span>Book a quick 1-on-1 discussion</span>
+                <span>Book a free strategy consultation</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
             </div>

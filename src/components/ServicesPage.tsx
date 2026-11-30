@@ -527,11 +527,11 @@ export const ServicesPage: React.FC = () => {
                 </div>
 
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] text-[#000000]">
-                  UGC Ads That Cut Meta CPA and <span className="text-[#ffb400]">Lift ROAS</span>
+                  UGC Video Creation Agency for Brands That Demand <span className="text-[#ffb400]">Lower CPA &amp; Higher ROAS</span>
                 </h1>
 
                 <p className="text-base sm:text-lg text-[#595858] leading-relaxed max-w-2xl font-normal">
-                  In 2026, raw beats polished on Meta. We produce scroll-stopping, high-converting UGC video ads for D2C brands in India and global markets. From demographic creator casting and direct-response scripting to 3-hook iterative testing — delivered in 15–20 days, fully licensed for advertising.
+                  Go Ads Live is an elite UGC video creation agency delivering high-converting UGC video production, UGC content creation services, and product video production. We produce scroll-stopping short form video creation and video advertising creatives engineered to scale alongside our <a href="/services/meta-ads" className="text-[#56AAEA] font-semibold hover:underline">Meta Ads agency</a> and <a href="/services/social-media-marketing" className="text-[#56AAEA] font-semibold hover:underline">social media marketing agency</a> campaigns.
                 </p>
 
                 {/* Hero Key Metrics */}
