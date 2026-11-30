@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 50" width="120" height="50">
+  <defs>
+    <linearGradient id="bgPill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="50%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="face1G" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+    <linearGradient id="face2G" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="face3G" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded pill -->
+  <rect x="1" y="1" width="118" height="48" rx="14" fill="url(#bgPill)" stroke="#F59E0B" stroke-width="1.2"/>
+
+  <!-- Decorative sparkles -->
+  <g fill="#F59E0B">
+    <polygon points="12,12 13.5,8 15,12 19,13.5 15,15 13.5,19 12,15 8,13.5">
+      <animateTransform attributeName="transform" type="rotate" from="0 13.5 13.5" to="360 13.5 13.5" dur="4s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  <g fill="#7C3AED">
+    <polygon points="106,12 107.5,9 109,12 112,13.5 109,15 107.5,18 106,15 103,13.5">
+      <animateTransform attributeName="transform" type="rotate" from="360 107.5 13.5" to="0 107.5 13.5" dur="3.5s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Face 1 (Left: Cheerful Yellow) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" keyTimes="0; 0.5; 1" dur="2.2s" repeatCount="indefinite"/>
+    <circle cx="28" cy="25" r="13" fill="url(#face1G)" stroke="#FFFFFF" stroke-width="1.8"/>
+    <!-- Eyes -->
+    <ellipse cx="24" cy="22" rx="1.6" ry="2.2" fill="#0F172A">
+      <animate attributeName="ry" values="2.2; 0.3; 2.2" keyTimes="0; 0.5; 1" dur="3s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="32" cy="22" rx="1.6" ry="2.2" fill="#0F172A">
+      <animate attributeName="ry" values="2.2; 0.3; 2.2" keyTimes="0; 0.5; 1" dur="3s" repeatCount="indefinite"/>
+    </ellipse>
+    <!-- Big Smile -->
+    <path d="M23 26 Q28 32 33 26" stroke="#0F172A" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- Rosy Cheeks -->
+    <ellipse cx="21" cy="25.5" rx="2.2" ry="1.4" fill="#EF4444" opacity="0.55"/>
+    <ellipse cx="35" cy="25.5" rx="2.2" ry="1.4" fill="#EF4444" opacity="0.55"/>
+  </g>
+
+  <!-- Face 2 (Center: Ecstatic Orange with sunglasses/cool smile) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3.5; 0,0" keyTimes="0; 0.5; 1" dur="1.8s" repeatCount="indefinite"/>
+    <circle cx="58" cy="25" r="14.5" fill="url(#face2G)" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Sparkle Eyes -->
+    <polygon points="53,20 54,18 55,20 57,21 55,22 54,24 53,22 51,21" fill="#FFFFFF">
+      <animateTransform attributeName="transform" type="scale" values="1; 1.25; 1" transform-origin="54 21" dur="1.2s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="63,20 64,18 65,20 67,21 65,22 64,24 63,22 61,21" fill="#FFFFFF">
+      <animateTransform attributeName="transform" type="scale" values="1; 1.25; 1" transform-origin="64 21" dur="1.2s" repeatCount="indefinite"/>
+    </polygon>
+    <!-- Open Joyful Smile -->
+    <path d="M52 26.5 Q58 35 64 26.5 Z" fill="#0F172A"/>
+    <path d="M55 28.5 Q58 31.5 61 28.5" fill="#EF4444"/>
+    <!-- Blush -->
+    <ellipse cx="50" cy="26" rx="2.4" ry="1.5" fill="#EF4444" opacity="0.6"/>
+    <ellipse cx="66" cy="26" rx="2.4" ry="1.5" fill="#EF4444" opacity="0.6"/>
+  </g>
+
+  <!-- Face 3 (Right: Purple Winking / Loving Heart) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" keyTimes="0; 0.5; 1" dur="2.5s" repeatCount="indefinite"/>
+    <circle cx="88" cy="25" r="13" fill="url(#face3G)" stroke="#FFFFFF" stroke-width="1.8"/>
+    <!-- Left Eye: Heart -->
+    <path d="M82.5 21 C82.5 19.5 84 19 85 20.2 C86 19 87.5 19.5 87.5 21 C87.5 23 85 24.5 85 24.5 C85 24.5 82.5 23 82.5 21 Z" fill="#FFFFFF">
+      <animateTransform attributeName="transform" type="scale" values="1; 1.2; 1" transform-origin="85 21" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <!-- Right Eye: Playful Wink -->
+    <path d="M90 22 Q93 20 96 23" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- Cute Smile -->
+    <path d="M83 26.5 Q88 31.5 93 26.5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- Blush -->
+    <ellipse cx="82" cy="26" rx="2.2" ry="1.4" fill="#F472B6" opacity="0.6"/>
+    <ellipse cx="94" cy="26" rx="2.2" ry="1.4" fill="#F472B6" opacity="0.6"/>
+  </g>
+</svg>

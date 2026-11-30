@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" fill="none">
+  <rect width="80" height="80" rx="12" fill="#181c24" stroke="#2e384d" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="metaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0064E0"/>
+      <stop offset="50%" stop-color="#0081FB"/>
+      <stop offset="100%" stop-color="#00B2FF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(19, 13)">
+    <path fill="url(#metaGrad)" d="M30.6 6.3C27.9 2.4 23.4 0 18.5 0 11.2 0 5.4 5.3 5.4 12.3c0 7.2 6.1 12.8 13.1 12.8 4.9 0 9.4-2.4 12.1-6.3 2.7 3.9 7.2 6.3 12.1 6.3 7 0 13.1-5.6 13.1-12.8C55.8 5.3 50 0 42.7 0c-4.9 0-9.4 2.4-12.1 6.3zm-12.1 14c-4.6 0-8.3-3.6-8.3-8 0-4.3 3.6-8 8.3-8 3.5 0 6.6 2.1 8 5.2-.4.7-.9 1.5-1.5 2.2-1.7 2-4.1 4.6-6.5 8.6zm24.2 0c-2.4-4-4.8-6.6-6.5-8.6-.6-.7-1.1-1.5-1.5-2.2 1.4-3.1 4.5-5.2 8-5.2 4.6 0 8.3 3.7 8.3 8 0 4.4-3.7 8-8.3 8z" transform="scale(0.75)"/>
+  </g>
+  <text x="40" y="58" font-family="'Poppins', sans-serif" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.3">Meta</text>
+  <text x="40" y="69" font-family="'Poppins', sans-serif" font-size="7.5" font-weight="600" fill="#0081FB" text-anchor="middle" letter-spacing="0.5">PARTNER</text>
+</svg>
+

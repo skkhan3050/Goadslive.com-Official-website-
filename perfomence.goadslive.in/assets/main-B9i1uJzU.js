@@ -1,0 +1,1 @@
+import{R as r,j as e,b as n,H as s,a as c}from"./index-BKqZXMhM.js";const o=document.getElementById("header-root");o&&r.createRoot(o).render(e.jsx(n.StrictMode,{children:e.jsx(s,{})}));const t=document.getElementById("hero-root");t&&r.createRoot(t).render(e.jsx(n.StrictMode,{children:e.jsx(c,{})}));
